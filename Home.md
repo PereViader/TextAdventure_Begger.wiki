@@ -1,4 +1,4 @@
 Welcome to the TextAdventure_Begger wiki!
 
-[How To Play]
-[Map]
+[How To Play|how-to-play]
+[Map|Map]
